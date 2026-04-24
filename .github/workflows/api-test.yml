@@ -9,6 +9,11 @@ jobs:
     runs-on: ubuntu-latest
 
     steps:
+      - name: Show versions
+        run: |
+          node -v
+          npm -v
+          newman -v
       - name: Checkout code
         uses: actions/checkout@v3
 
